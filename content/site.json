@@ -1,0 +1,166 @@
+{
+  "$schema": "../schemas/site.schema.json",
+  "empresa": {
+    "nome": "Jô Barcelos",
+    "slogan": "Terapeuta humanizada",
+    "descricao": "Terapia de impacto, reiki e massagem com pedras quentes em Florianópolis e online. Conversas diretas para quem quer parar de se sabotar.",
+    "fundacao": null
+  },
+  "nicho": { "id": "terapias-integrativas", "subnicho": "terapia-de-impacto" },
+  "schemaType": "ProfessionalService",
+  "hero": {
+    "eyebrow": "Terapeuta humanizada · Florianópolis e online",
+    "titulo": "Ninguém prospera reclamando.",
+    "subtitulo": "Terapia de impacto, reiki e massagem com pedras quentes para quem cansou de se sabotar e quer olhar a própria vida com verdade.",
+    "cta": "Agendar pelo WhatsApp",
+    "ctaSecundario": "Ver atendimentos"
+  },
+  "proposta": {
+    "titulo": "Aqui não tem fofura. Tem verdade dita com cuidado.",
+    "itens": [
+      {
+        "titulo": "Direto ao ponto",
+        "texto": "Sem rodeios e sem meses de conversa em volta do problema. A gente vai no que trava você."
+      },
+      {
+        "titulo": "Humanizado",
+        "texto": "Escuta de verdade, no seu tempo. Firmeza não é frieza."
+      },
+      {
+        "titulo": "Com método",
+        "texto": "Neurociência, PNL e hipnose a serviço do seu desenvolvimento, não de fórmulas prontas."
+      }
+    ]
+  },
+  "servicos": [
+    {
+      "nome": "Terapia de impacto",
+      "descricao": "Uma conversa direta, que vai ao centro do que está travando você: autossabotagem, autoestima, relacionamentos. Quando faz sentido, entram técnicas de PNL e hipnose.",
+      "preco": "R$ 150",
+      "duracao": "1h30",
+      "formato": "Presencial ou online",
+      "destaque": true,
+      "mensagemWhatsapp": "Oi! Vim pelo site e queria agendar uma terapia de impacto."
+    },
+    {
+      "nome": "Reiki",
+      "descricao": "Imposição de mãos para desacelerar, relaxar e se reconectar. A sessão é feita com a pessoa deitada e vestida, em ambiente tranquilo, ou à distância.",
+      "preco": "R$ 120",
+      "duracao": "1h",
+      "formato": "Presencial ou à distância",
+      "destaque": false,
+      "mensagemWhatsapp": "Oi! Vim pelo site e queria agendar uma sessão de reiki."
+    },
+    {
+      "nome": "Massagem com pedras quentes",
+      "descricao": "Pedras aquecidas e toque firme para soltar a tensão do corpo e acalmar a cabeça. Uma hora só sua.",
+      "preco": "R$ 150",
+      "duracao": "1h",
+      "formato": "Presencial",
+      "destaque": false,
+      "mensagemWhatsapp": "Oi! Vim pelo site e queria agendar uma massagem com pedras quentes."
+    }
+  ],
+  "impacto": {
+    "eyebrow": "Terapia de impacto",
+    "titulo": "O que é, e o que não é.",
+    "e": [
+      "Uma conversa franca, com começo, meio e direção",
+      "Foco no que você pode mudar a partir de hoje",
+      "Técnicas de PNL e hipnose quando ajudam",
+      "Espaço seguro, sem julgamento"
+    ],
+    "naoE": [
+      "Papo de autoajuda com frases prontas",
+      "Alguém dizendo só o que você quer ouvir",
+      "Psicoterapia ou tratamento de saúde",
+      "Mudança sem a sua parte"
+    ]
+  },
+  "passos": {
+    "titulo": "Agendar é simples.",
+    "itens": [
+      { "titulo": "Escolha o atendimento", "texto": "Toque no botão do serviço que você quer." },
+      { "titulo": "Fale no WhatsApp", "texto": "A mensagem já vai pronta. É só enviar." },
+      {
+        "titulo": "Combine o horário",
+        "texto": "Segunda a sexta, das 18h às 21h. Sábado, das 16h às 19h."
+      }
+    ]
+  },
+  "sobre": {
+    "titulo": "Jô Barcelos",
+    "texto": "Sou terapeuta humanizada. Acredito que a mudança começa quando a gente para de olhar a prova do outro e assume a própria. Meu trabalho junta escuta, firmeza e método para ajudar pessoas a vencer a autossabotagem, cuidar da autoestima e construir relações mais saudáveis.",
+    "credenciais": [
+      "Pós-graduada em Neurociência e Desenvolvimento Humano",
+      "Formação em Hipnose Clínica",
+      "Perita em Programação Neurolinguística",
+      "Formada em Administração"
+    ]
+  },
+  "palestras": {
+    "eyebrow": "Palestras",
+    "titulo": "A mesma franqueza, para um auditório inteiro.",
+    "texto": "Autoestima, autossabotagem e inteligência emocional para empresas, escolas, igrejas e eventos.",
+    "temas": [
+      {
+        "titulo": "Ninguém prospera reclamando",
+        "texto": "Protagonismo e o fim da autossabotagem."
+      },
+      { "titulo": "A prova é individual", "texto": "Responsabilidade, metas e disciplina." },
+      {
+        "titulo": "Você merece paz, não o caos",
+        "texto": "Autoestima e relacionamentos saudáveis."
+      }
+    ],
+    "cta": "Levar a Jô para o seu evento",
+    "mensagemWhatsapp": "Oi, Jô! Vim pelo site e queria saber sobre palestras para um evento."
+  },
+  "diferenciais": [],
+  "depoimentos": [],
+  "faq": [
+    {
+      "pergunta": "A terapia de impacto é psicoterapia?",
+      "resposta": "Não. É um trabalho de desenvolvimento humano, com conversa direta e técnicas como PNL e hipnose. Não substitui acompanhamento psicológico ou médico."
+    },
+    {
+      "pergunta": "Posso fazer online?",
+      "resposta": "Sim. Terapia de impacto e reiki podem ser online. A massagem com pedras quentes é só presencial."
+    },
+    {
+      "pergunta": "Onde é o atendimento presencial?",
+      "resposta": "Em Florianópolis. O endereço é enviado pelo WhatsApp depois que o horário é confirmado."
+    },
+    {
+      "pergunta": "Quanto tempo dura cada sessão?",
+      "resposta": "A terapia de impacto dura cerca de 1h30. Reiki e massagem, 1h."
+    },
+    {
+      "pergunta": "Quais são os horários?",
+      "resposta": "Segunda a sexta, das 18h às 21h, e sábado, das 16h às 19h."
+    },
+    {
+      "pergunta": "Como funciona o reiki à distância?",
+      "resposta": "Você combina o horário pelo WhatsApp e recebe as orientações para se preparar em casa, num lugar tranquilo."
+    }
+  ],
+  "localizacao": { "endereco": "", "cidade": "Florianópolis", "uf": "SC" },
+  "horarios": [
+    { "dias": "Segunda a sexta", "codigo": "Mo-Fr", "abre": "18:00", "fecha": "21:00" },
+    { "dias": "Sábado", "codigo": "Sa", "abre": "16:00", "fecha": "19:00" }
+  ],
+  "contato": {
+    "whatsapp": "5548999193273",
+    "mensagemWhatsapp": "Oi! Vim pelo site e queria agendar um atendimento.",
+    "instagram": "https://www.instagram.com/terapeutajobarcelos/"
+  },
+  "ctaFinal": {
+    "titulo": "A mudança começa quando você decide.",
+    "texto": "Escolha o atendimento e fale direto comigo pelo WhatsApp.",
+    "cta": "Agendar agora"
+  },
+  "seo": {
+    "titulo": "Jô Barcelos | Terapeuta humanizada em Florianópolis",
+    "descricao": "Terapia de impacto, reiki e massagem com pedras quentes em Florianópolis e online. Agende pelo WhatsApp."
+  }
+}

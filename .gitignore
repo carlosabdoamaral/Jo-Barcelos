@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.remember/
+playwright-report/
+test-results/
+.lighthouseci/
+*.log
+src/styles/tokens.css
+.vite-ssg-temp/

@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Design tokens",
+  "type": "object",
+  "required": ["cores", "tipografia", "espacamento", "raios", "sombras"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "cores": {
+      "type": "object",
+      "required": [
+        "primaria",
+        "primariaTexto",
+        "secundaria",
+        "fundo",
+        "superficie",
+        "texto",
+        "textoSuave",
+        "sucesso",
+        "alerta"
+      ],
+      "additionalProperties": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+    },
+    "tipografia": {
+      "type": "object",
+      "required": ["familiaTitulos", "familiaCorpo", "escala"],
+      "properties": {
+        "familiaTitulos": { "type": "string" },
+        "familiaCorpo": { "type": "string" },
+        "escala": { "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+    "espacamento": { "type": "object", "additionalProperties": { "type": "string" } },
+    "raios": { "type": "object", "additionalProperties": { "type": "string" } },
+    "sombras": { "type": "object", "additionalProperties": { "type": "string" } }
+  }
+}
