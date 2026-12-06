@@ -14,10 +14,8 @@
       <h2>Atendimento pelo WhatsApp</h2>
       <p>
         Quando você conversa pelo WhatsApp, usamos seu nome, telefone e o horário escolhido apenas
-        para agendar e lembrar o seu atendimento. Parte das respostas pode ser feita por um
-        assistente automático, que usa inteligência artificial para entender a sua mensagem e
-        consultar a agenda. O conteúdo das conversas é apagado periodicamente e nunca é usado para
-        outra finalidade.
+        para agendar e lembrar o seu atendimento. Esses dados nunca são usados para outra
+        finalidade.
       </p>
       <h2>Seus direitos</h2>
       <p>
