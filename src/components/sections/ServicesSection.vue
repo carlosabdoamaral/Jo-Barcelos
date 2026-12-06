@@ -1,9 +1,9 @@
 <template>
   <section id="servicos" class="section">
     <div class="container">
-      <p class="eyebrow">Atendimentos</p>
-      <h2 class="section__title">Escolha por onde começar.</h2>
-      <ul class="services">
+      <p class="eyebrow">{{ secao.eyebrow }}</p>
+      <h2 class="section__title">{{ secao.titulo }}</h2>
+      <ul :class="['services', { 'services--single': site.servicos.length === 1 }]">
         <li
           v-for="(s, i) in site.servicos"
           :key="s.nome"
@@ -43,6 +43,11 @@ class ServicesSection extends Vue {
   utms: string[] = []
   get site() {
     return contentStore.site
+  }
+  get secao() {
+    return (
+      this.site.servicosSecao ?? { eyebrow: 'Atendimentos', titulo: 'Escolha por onde começar.' }
+    )
   }
   link(mensagem?: string) {
     const c = this.site.contato

@@ -3,17 +3,20 @@
   "empresa": {
     "nome": "Jô Barcelos",
     "slogan": "Terapeuta humanizada",
-    "descricao": "Terapia de impacto, reiki e massagem com pedras quentes em Florianópolis e online. Conversas diretas para quem quer parar de se sabotar.",
+    "descricao": "Terapia de impacto em Florianópolis e online. Conversas diretas, com método, para quem quer parar de se sabotar.",
     "fundacao": null
   },
-  "nicho": { "id": "terapias-integrativas", "subnicho": "terapia-de-impacto" },
+  "nicho": {
+    "id": "terapias-integrativas",
+    "subnicho": "terapia-de-impacto"
+  },
   "schemaType": "ProfessionalService",
   "hero": {
     "eyebrow": "Terapeuta humanizada · Florianópolis e online",
     "titulo": "Ninguém prospera reclamando.",
-    "subtitulo": "Terapia de impacto, reiki e massagem com pedras quentes para quem cansou de se sabotar e quer olhar a própria vida com verdade.",
+    "subtitulo": "Terapia de impacto para quem cansou de se sabotar e quer olhar a própria vida com verdade. Em Florianópolis ou online.",
     "cta": "Agendar pelo WhatsApp",
-    "ctaSecundario": "Ver atendimentos"
+    "ctaSecundario": "Como funciona"
   },
   "proposta": {
     "titulo": "Aqui não tem fofura. Tem verdade dita com cuidado.",
@@ -41,24 +44,6 @@
       "formato": "Presencial ou online",
       "destaque": true,
       "mensagemWhatsapp": "Oi! Vim pelo site e queria agendar uma terapia de impacto."
-    },
-    {
-      "nome": "Reiki",
-      "descricao": "Imposição de mãos para desacelerar, relaxar e se reconectar. A sessão é feita com a pessoa deitada e vestida, em ambiente tranquilo, ou à distância.",
-      "preco": "R$ 120",
-      "duracao": "1h",
-      "formato": "Presencial ou à distância",
-      "destaque": false,
-      "mensagemWhatsapp": "Oi! Vim pelo site e queria agendar uma sessão de reiki."
-    },
-    {
-      "nome": "Massagem com pedras quentes",
-      "descricao": "Pedras aquecidas e toque firme para soltar a tensão do corpo e acalmar a cabeça. Uma hora só sua.",
-      "preco": "R$ 150",
-      "duracao": "1h",
-      "formato": "Presencial",
-      "destaque": false,
-      "mensagemWhatsapp": "Oi! Vim pelo site e queria agendar uma massagem com pedras quentes."
     }
   ],
   "impacto": {
@@ -80,8 +65,14 @@
   "passos": {
     "titulo": "Agendar é simples.",
     "itens": [
-      { "titulo": "Escolha o atendimento", "texto": "Toque no botão do serviço que você quer." },
-      { "titulo": "Fale no WhatsApp", "texto": "A mensagem já vai pronta. É só enviar." },
+      {
+        "titulo": "Toque em agendar",
+        "texto": "Qualquer botão de agendar do site leva você ao WhatsApp."
+      },
+      {
+        "titulo": "Fale no WhatsApp",
+        "texto": "A mensagem já vai pronta. É só enviar."
+      },
       {
         "titulo": "Combine o horário",
         "texto": "Segunda a sexta, das 18h às 21h. Sábado, das 16h às 19h."
@@ -107,7 +98,10 @@
         "titulo": "Ninguém prospera reclamando",
         "texto": "Protagonismo e o fim da autossabotagem."
       },
-      { "titulo": "A prova é individual", "texto": "Responsabilidade, metas e disciplina." },
+      {
+        "titulo": "A prova é individual",
+        "texto": "Responsabilidade, metas e disciplina."
+      },
       {
         "titulo": "Você merece paz, não o caos",
         "texto": "Autoestima e relacionamentos saudáveis."
@@ -125,29 +119,43 @@
     },
     {
       "pergunta": "Posso fazer online?",
-      "resposta": "Sim. Terapia de impacto e reiki podem ser online. A massagem com pedras quentes é só presencial."
+      "resposta": "Sim. A terapia de impacto pode ser presencial, em Florianópolis, ou online, por videochamada."
     },
     {
       "pergunta": "Onde é o atendimento presencial?",
       "resposta": "Em Florianópolis. O endereço é enviado pelo WhatsApp depois que o horário é confirmado."
     },
     {
-      "pergunta": "Quanto tempo dura cada sessão?",
-      "resposta": "A terapia de impacto dura cerca de 1h30. Reiki e massagem, 1h."
+      "pergunta": "Quanto custa?",
+      "resposta": "A sessão de terapia de impacto custa R$ 150."
+    },
+    {
+      "pergunta": "Quanto tempo dura a sessão?",
+      "resposta": "Cerca de 1h30."
     },
     {
       "pergunta": "Quais são os horários?",
       "resposta": "Segunda a sexta, das 18h às 21h, e sábado, das 16h às 19h."
-    },
-    {
-      "pergunta": "Como funciona o reiki à distância?",
-      "resposta": "Você combina o horário pelo WhatsApp e recebe as orientações para se preparar em casa, num lugar tranquilo."
     }
   ],
-  "localizacao": { "endereco": "", "cidade": "Florianópolis", "uf": "SC" },
+  "localizacao": {
+    "endereco": "",
+    "cidade": "Florianópolis",
+    "uf": "SC"
+  },
   "horarios": [
-    { "dias": "Segunda a sexta", "codigo": "Mo-Fr", "abre": "18:00", "fecha": "21:00" },
-    { "dias": "Sábado", "codigo": "Sa", "abre": "16:00", "fecha": "19:00" }
+    {
+      "dias": "Segunda a sexta",
+      "codigo": "Mo-Fr",
+      "abre": "18:00",
+      "fecha": "21:00"
+    },
+    {
+      "dias": "Sábado",
+      "codigo": "Sa",
+      "abre": "16:00",
+      "fecha": "19:00"
+    }
   ],
   "contato": {
     "whatsapp": "5548999193273",
@@ -156,11 +164,15 @@
   },
   "ctaFinal": {
     "titulo": "A mudança começa quando você decide.",
-    "texto": "Escolha o atendimento e fale direto comigo pelo WhatsApp.",
+    "texto": "Fale direto comigo pelo WhatsApp e escolha o melhor horário.",
     "cta": "Agendar agora"
   },
   "seo": {
     "titulo": "Jô Barcelos | Terapeuta humanizada em Florianópolis",
-    "descricao": "Terapia de impacto, reiki e massagem com pedras quentes em Florianópolis e online. Agende pelo WhatsApp."
+    "descricao": "Terapia de impacto com Jô Barcelos, terapeuta humanizada, em Florianópolis e online. Agende pelo WhatsApp."
+  },
+  "servicosSecao": {
+    "eyebrow": "O atendimento",
+    "titulo": "Uma sessão. Uma conversa que muda a direção."
   }
 }

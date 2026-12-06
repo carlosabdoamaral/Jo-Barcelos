@@ -390,9 +390,48 @@ ol {
 .service .btn {
   align-self: flex-start;
 }
+.services--single .service__num {
+  display: none;
+}
 @media (min-width: 900px) {
   .services {
     grid-template-columns: repeat(3, 1fr);
+  }
+  /* Um serviço só: cartão largo em duas colunas. */
+  .services--single {
+    grid-template-columns: 1fr;
+  }
+  .services--single .service {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      'name price'
+      'meta price'
+      'desc btn';
+    column-gap: 3rem;
+    align-items: start;
+  }
+  .services--single .service__name {
+    grid-area: name;
+    font-size: 2.75rem;
+  }
+  .services--single .service__meta {
+    grid-area: meta;
+  }
+  .services--single .service__desc {
+    grid-area: desc;
+    max-width: 52ch;
+    font-size: var(--texto-lg);
+  }
+  .services--single .service__price {
+    grid-area: price;
+    font-size: 3rem;
+    margin: 0;
+    text-align: right;
+  }
+  .services--single .btn {
+    grid-area: btn;
+    align-self: end;
   }
 }
 

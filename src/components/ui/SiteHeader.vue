@@ -3,7 +3,7 @@
     <div class="container header__inner">
       <RouterLink to="/" class="header__brand">{{ site.empresa.nome }}</RouterLink>
       <nav class="header__nav" aria-label="Principal">
-        <a href="#servicos">Atendimentos</a>
+        <a href="#servicos">A terapia</a>
         <a href="#sobre">Sobre</a>
         <a v-if="site.palestras" href="#palestras">Palestras</a>
         <a href="#faq">Dúvidas</a>

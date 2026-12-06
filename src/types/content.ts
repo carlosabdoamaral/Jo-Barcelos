@@ -49,6 +49,7 @@ export interface SiteContent {
   }
   proposta: { titulo: string; itens: PropostaItem[] }
   servicos: Servico[]
+  servicosSecao?: { eyebrow: string; titulo: string }
   impacto?: { eyebrow?: string; titulo: string; e: string[]; naoE: string[] }
   passos?: { titulo: string; itens: ItemTexto[] }
   sobre: { titulo: string; texto: string; credenciais?: string[] }
