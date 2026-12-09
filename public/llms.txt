@@ -25,5 +25,5 @@ Florianópolis - SC
 - Quais são os horários? Segunda a sexta, das 18h às 21h, e sábado, das 16h às 19h.
 
 ## Links
-- Site: https://carlosabdoamaral.github.io/Jo-Barcelos/
-- Privacidade: https://carlosabdoamaral.github.io/Jo-Barcelos/privacidade
+- Site: https://terapeutajobarcelos.com.br/
+- Privacidade: https://terapeutajobarcelos.com.br/privacidade

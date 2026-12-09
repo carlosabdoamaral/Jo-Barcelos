@@ -1,8 +1,8 @@
 // Configuração pública do site. Nenhum segredo aqui.
 export default {
-  siteUrl: 'https://carlosabdoamaral.github.io/Jo-Barcelos',
-  basePath: '/Jo-Barcelos/', // '/' se houver domínio próprio
-  customDomain: '', // gera CNAME se preenchido
+  siteUrl: 'https://terapeutajobarcelos.com.br',
+  basePath: '/', // '/' se houver domínio próprio
+  customDomain: 'terapeutajobarcelos.com.br', // gera CNAME se preenchido
   ga4Id: '',
   formspreeId: '',
   locale: 'pt-BR',
