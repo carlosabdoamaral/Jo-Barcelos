@@ -62,8 +62,12 @@ export function buildHead(s: SiteContent, path = '/', title = s.seo.titulo): Use
   ]
   if (config.noindex) meta.push({ name: 'robots', content: 'noindex, nofollow' })
   if (s.seo.imagemOg) {
-    meta.push({ property: 'og:image', content: s.seo.imagemOg })
-    meta.push({ name: 'twitter:image', content: s.seo.imagemOg })
+    // Caminho relativo vira URL absoluta no domínio do site.
+    const img = /^https?:/.test(s.seo.imagemOg)
+      ? s.seo.imagemOg
+      : canonicalUrl('/' + s.seo.imagemOg)
+    meta.push({ property: 'og:image', content: img })
+    meta.push({ name: 'twitter:image', content: img })
   }
   return {
     title,

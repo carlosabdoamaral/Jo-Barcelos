@@ -16,7 +16,9 @@
     "titulo": "Ninguém prospera reclamando.",
     "subtitulo": "Terapia de impacto para quem cansou de se sabotar e quer olhar a própria vida com verdade. Em Florianópolis ou online.",
     "cta": "Agendar pelo WhatsApp",
-    "ctaSecundario": "Como funciona"
+    "ctaSecundario": "Como funciona",
+    "imagem": "img/jo-barcelos-800.webp",
+    "imagemAlt": "Jô Barcelos sorrindo, sentada numa poltrona clara com uma xícara de café e um notebook"
   },
   "proposta": {
     "titulo": "Aqui não tem fofura. Tem verdade dita com cuidado.",
@@ -169,7 +171,8 @@
   },
   "seo": {
     "titulo": "Jô Barcelos | Terapeuta humanizada em Florianópolis",
-    "descricao": "Terapia de impacto com Jô Barcelos, terapeuta humanizada, em Florianópolis e online. Agende pelo WhatsApp."
+    "descricao": "Terapia de impacto com Jô Barcelos, terapeuta humanizada, em Florianópolis e online. Agende pelo WhatsApp.",
+    "imagemOg": "img/jo-barcelos-800.webp"
   },
   "servicosSecao": {
     "eyebrow": "O atendimento",
