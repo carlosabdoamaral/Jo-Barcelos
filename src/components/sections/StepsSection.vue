@@ -1,5 +1,5 @@
 <template>
-  <section v-if="passos" id="como-agendar" class="section">
+  <section v-if="passos" id="como-agendar" class="section section--alt">
     <div class="container">
       <h2 class="section__title">{{ passos.titulo }}</h2>
       <ol class="steps">

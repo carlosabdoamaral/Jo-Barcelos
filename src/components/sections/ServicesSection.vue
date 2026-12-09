@@ -1,5 +1,5 @@
 <template>
-  <section id="servicos" class="section">
+  <section id="servicos" class="section section--alt">
     <div class="container">
       <p class="eyebrow">{{ secao.eyebrow }}</p>
       <h2 class="section__title">{{ secao.titulo }}</h2>

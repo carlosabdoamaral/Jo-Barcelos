@@ -1,5 +1,5 @@
 <template>
-  <section v-if="p" id="palestras" class="section talks">
+  <section v-if="p" id="palestras" class="section section--alt talks">
     <div class="container">
       <p v-if="p.eyebrow" class="eyebrow">{{ p.eyebrow }}</p>
       <h2 class="section__title">{{ p.titulo }}</h2>
